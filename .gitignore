@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Compiled python files
+*.pyc
+
+# VS Code settings (optional)
+.vscode/
+
+# Generated files (optional)
+data/audio/
+
+# Model cache (optional)
+*.bin

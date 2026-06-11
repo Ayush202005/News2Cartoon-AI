@@ -1,0 +1,33 @@
+{
+    "people": [
+        "Sam",
+        "Anthropic",
+        "w. OpenAI00:00:34.360>c>",
+        "Sam Altman",
+        "Claude",
+        "Altman",
+        "OpenAI",
+        "Elon Musk's",
+        "Him Kaur Saroya"
+    ],
+    "organizations": [
+        "Amazon",
+        "First Force Vantage",
+        "OpenAI/c>00:05:19.000>c>",
+        "Claude",
+        "statement00:01:26.760>c>",
+        "Meta",
+        "OpenAI",
+        "SEC",
+        "IPO",
+        "S-1 prospectus00:00:37.160>c>"
+    ],
+    "places": [
+        "OpenAI",
+        "AI",
+        "US",
+        "Nvidia"
+    ],
+    "sentiment": "neutral",
+    "category": "economy"
+}
